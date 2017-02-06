@@ -49,9 +49,44 @@ This methods delete a [Person](#person) from the database and return the corresp
 
 *Input parameters:*
 
-- **idPerson**: the of the person which will be deleted.
+- **idPerson**: the ID of the person which will be deleted.
+
+***
+
+- getCurrentHealth(long **idPerson**):
+
+This method returns the current health profile of a person. The health profile is encapsulated in a [CurrentHealth](#current) object.
+
+*Input parameters:*
+
+- **idPerson**: the ID of the person.
+
+***
+
+- saveMeasure(long **idPerson**, Measure **m**):
+
+Save a new measure on a health profile of a person. Takes as input the id of a person and a [Measure](#measure) object. Save the measure and then return the saved object.
+
+*Input parameters:*
+
+- **idPerson**: the id of the person on which the measure is correlated.
+- **measure**: the measure which will be saved.
+
+***
+
+- getMeasure(long **mid**):
+
+This method return a [Measure](#measure) object filtered by ID.
+
+*Input parameters:*
+
+- **mid**: the id of the measure.
+
+***
 
 
 ## Objects description:
 
 - <a name="person"></a> **Person**
+- <a name="current"></a> **CurrentHealth**
+- <a name="measure"></a> **Measure**

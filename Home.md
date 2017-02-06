@@ -7,3 +7,17 @@ This service exposes a series of method to read and update these information thr
 Look at: [https://service01-dataservice.herokuapp.com/ws/data_service?wsdl](https://service01-dataservice.herokuapp.com/ws/data_service?wsdl) for the WSDL document.
 
 ## API documentation:
+
+- listPeople():
+
+Return the list of available people in the database including the current health state.
+
+***
+
+- getPerson(long **id**)
+
+This method returns a specific person filtered by the id.
+
+*Input parameters:*
+
+- **id**: the id of the person to search.

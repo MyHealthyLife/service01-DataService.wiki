@@ -21,3 +21,37 @@ This method returns a specific person filtered by the id.
 *Input parameters:*
 
 - **id**: the id of the person to search.
+
+***
+
+- register(Person p):
+
+Takes as input a [Person](#person) a stores it in the database.
+
+*Input parameters:*
+- **p**: the person which will be saved.
+
+***
+
+- updatePerson(Person **p**):
+
+This method updates an already existing [Person](#person).
+
+*Input parameters:*
+
+- **p**: the Person to update.
+
+***
+
+- deletePerson(long **idPerson**):
+
+This methods delete a [Person](#person) from the database and return the corresponding ID.
+
+*Input parameters:*
+
+- **idPerson**: the of the person which will be deleted.
+
+
+## Objects description:
+
+- <a name="person"></a> **Person**

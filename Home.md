@@ -105,6 +105,29 @@ This method deletes a [Measure](#measure) from the database.
 
 ## Objects description:
 
-- <a name="person"></a> **Person**
-- <a name="current"></a> **CurrentHealth**
-- <a name="measure"></a> **Measure**
+- <a name="person"></a> **Person**:
+
+This object contains all the personal information of the person. It contains:
+
+- the id of the person;
+- the name of the person;
+- the surname;
+- the birthrate;
+- the username;
+- the username of the telegram account of the person;
+- the [CurrentHealth](#current).
+
+***
+
+- <a name="current"></a> **CurrentHealth**:
+
+This object contains the current heath state of the person, in particular it contains the latest [Measure](#measure) of the person.
+
+***
+- <a name="measure"></a> **Measure**:
+
+This object represent a measure, it contains:
+
+- the name of the measure;
+- the type of the measure (e.g. steps, height, etc..);
+- the value of the measure. 

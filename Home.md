@@ -84,6 +84,24 @@ This method return a [Measure](#measure) object filtered by ID.
 
 ***
 
+- updateMeasure(Measure **m**):
+
+This method updates an already existing [Measure](#measure).
+
+*Input parameters*:
+
+- **m**: the measure to update
+
+***
+
+- deleteMeasure(long **personId**, long **mid**):
+
+This method deletes a [Measure](#measure) from the database.
+
+*Input parameters:*
+
+- **personId**: the id of the person which owns the measure.
+- **mid**: the id of the measure to delete.
 
 ## Objects description:
 

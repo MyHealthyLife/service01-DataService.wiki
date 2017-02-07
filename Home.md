@@ -130,6 +130,12 @@ This method deletes a [Measure](#measure) from the database.
 - **personId**: the id of the person which owns the measure.
 - **mid**: the id of the measure to delete.
 
+***
+
+- getMeasureTypes():
+
+This method return all the measure type available (steps, weight, etc..).
+
 ## Objects description:
 
 - <a name="person"></a> **Person**:

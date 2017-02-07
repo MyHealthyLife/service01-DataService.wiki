@@ -53,6 +53,24 @@ This methods delete a [Person](#person) from the database and return the corresp
 
 ***
 
+- getPersonByUsername(String **username**):
+
+This method returns a [Person](#person) filtered by the username. the username is unique in db.
+
+*Input parameters:*
+- **username**: the username of the person.
+
+***
+
+- getPersonByTelegramUsername(String **username**):
+
+This method returns a [Person](#person) filtered by the telegram username. The telegram username is unique in db
+
+*Input parameters:*
+- **username**: the username of the person.
+
+***
+
 - getCurrentHealth(long **idPerson**):
 
 This method returns the current health profile of a person. The health profile is encapsulated in a [CurrentHealth](#current) object.
@@ -81,6 +99,15 @@ This method return a [Measure](#measure) object filtered by ID.
 *Input parameters:*
 
 - **mid**: the id of the measure.
+
+***
+
+- getMeasureHistory(long **personId**):
+
+This method returns a least of [Measure](#measure) which represent the whole measure history of a person.
+
+*Input parameters*:
+- **personId**: the ID of the person.
 
 ***
 

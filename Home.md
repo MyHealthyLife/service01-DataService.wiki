@@ -70,6 +70,14 @@ This method returns a [Person](#person) filtered by the telegram username. The t
 - **username**: the username of the person.
 
 ***
+- getPersonByTelegramId(String **telegramId**):
+
+This method searches retrieves a [Person](#person) by its Telgram id. The Telegram id is unique in the DB:
+
+*Input parameters:*
+- **telegramId**: the Telegram ID of the person.
+
+***
 
 - getCurrentHealth(long **idPerson**):
 

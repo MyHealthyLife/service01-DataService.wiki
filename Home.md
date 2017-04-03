@@ -144,6 +144,15 @@ This method deletes a [Measure](#measure) from the database.
 
 This method return all the measure type available (steps, weight, etc..).
 
+***
+- getWeatherForecast(long **personId**):
+
+This method return the weather forecast for the area into the person live.
+
+*Input parameters:*
+
+- **personId**: the ID of the person.
+
 ## Objects description:
 
 - <a name="person"></a> **Person**:

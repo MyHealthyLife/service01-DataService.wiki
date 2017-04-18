@@ -170,6 +170,54 @@ This object contains all the personal information of the person. It contains:
 - A boolean value which specify if the telegram account of the person is visible.
 - the [CurrentHealth](#current).
 
+```xml
+<xs:schema xmlns:tns="http://soap.dataservice.myhealthylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" >
+
+    <xs:element name="person" type="person_type"/>
+
+    <xs:complexType name="person_type">
+        <xs:sequence>
+            <xs:element name="birthdate" type="xs:dateTime" minOccurs="0"/>
+            <xs:element name="city" type="xs:string" minOccurs="0"/>
+            <xs:element name="country" type="xs:string" minOccurs="0"/>
+            <xs:element name="firstname" type="xs:string" minOccurs="0"/>
+            <xs:element name="healthProfile" type="healthProfile_type" minOccurs="0"/>
+            <xs:element name="idPerson" type="xs:long"/>
+            <xs:element name="lastname" type="xs:string" minOccurs="0"/>
+            <xs:element name="password" type="xs:string" minOccurs="0"/>
+            <xs:element name="sex" type="xs:string" minOccurs="0"/>
+            <xs:element name="telegramID" type="xs:string" minOccurs="0"/>
+            <xs:element name="telegramUsername" type="xs:string" minOccurs="0"/>
+            <xs:element name="username" type="xs:string" minOccurs="0"/>
+            <xs:element name="usernameVisible" type="xs:boolean" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="healthProfile_type">
+        <xs:sequence>
+            <xs:element name="currentHealth" type="currentHealth_type" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="currentHealth_type">
+        <xs:sequence>
+            <xs:element name="measure" type="measure_type" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="measure_type">
+        <xs:sequence>
+            <xs:element name="dateRegistered" type="xs:dateTime" minOccurs="0"/>
+            <xs:element name="measureType" type="xs:string" minOccurs="0"/>
+            <xs:element name="measureValue" type="xs:double" minOccurs="0"/>
+            <xs:element name="mid" type="xs:long"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
+
+```
+
 
 ***
 

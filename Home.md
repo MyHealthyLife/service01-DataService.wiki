@@ -1,6 +1,6 @@
 # Data Service
 
-This service stores and provides all the information regarding the users. The stored information contains: the personal information of the users (e.g. name, surname, birthdate, etc.) and the a list of medical measurment (e.g. the height, the weight, etc.). I also provides the information about the weather forecast in the area where the uer live. In order to provide the weather information, this service performes a serires of REST call to the [https://openweathermap.org/api](https://openweathermap.org/api) service.
+This service stores and provides all the information regarding the users. The stored information contains: the personal information of the users (e.g. name, surname, birthdate, etc.) and the a list of medical measurement (e.g. the height, the weight, etc.). I also provides the information about the weather forecast in the area where the user live. In order to provide the weather information, this service performs a series of REST call to the [https://openweathermap.org/api](https://openweathermap.org/api) service.
 
 This service exposes a series of method to read and update these information through a *SOAP* interface.
 

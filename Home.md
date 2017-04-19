@@ -164,11 +164,13 @@ This object contains all the personal information of the person. It contains:
 - the surname;
 - the birthrate;
 - the username;
-- the password
+- the password;
+- the city into the person live;
+- the country into the person live;
 - the username of the telegram account of the person;
 - the ID of the telegram account of the person
 - A boolean value which specify if the telegram account of the person is visible.
-- the [CurrentHealth](#current).
+- the [CurrentHealth](#current) object.
 
 The *Person* object is defined by the following XML schema:
 ```xml

@@ -170,6 +170,7 @@ This object contains all the personal information of the person. It contains:
 - A boolean value which specify if the telegram account of the person is visible.
 - the [CurrentHealth](#current).
 
+The Person object is defined by the following XML schema:
 ```xml
 <xs:schema xmlns:tns="http://soap.dataservice.myhealthylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" >
 

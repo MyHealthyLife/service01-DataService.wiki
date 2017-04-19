@@ -1,4 +1,4 @@
-# Data Service
+﻿# Data Service
 
 This service stores and provides all the information regarding the users. The stored information contains: the personal information of the users (e.g. name, surname, birthdate, etc.) and the a list of medical measurement (e.g. the height, the weight, etc.). I also provides the information about the weather forecast in the area where the user live. In order to provide the weather information, this service performs a series of REST call to the [https://openweathermap.org/api](https://openweathermap.org/api) service.
 
@@ -170,7 +170,7 @@ This object contains all the personal information of the person. It contains:
 - A boolean value which specify if the telegram account of the person is visible.
 - the [CurrentHealth](#current).
 
-The Person object is defined by the following XML schema:
+The *Person* object is defined by the following XML schema:
 ```xml
 <xs:schema xmlns:tns="http://soap.dataservice.myhealthylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" >
 
@@ -226,6 +226,32 @@ The Person object is defined by the following XML schema:
 
 This object contains the current heath state of the person, in particular it contains the latest [Measure](#measure) of the person.
 
+The *CurrentHealth* object is defined by the following XML schema:
+
+```xml
+<xs:schema xmlns:tns="http://soap.dataservice.myhealthylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0">
+
+    <xs:element name="currentHealth" type="currentHealth_type"/>
+
+    <xs:complexType name="currentHealth_type">
+        <xs:sequence>
+            <xs:element name="measure" type="measure_type" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="measure_type">
+        <xs:sequence>
+            <xs:element name="dateRegistered" type="xs:dateTime" minOccurs="0"/>
+            <xs:element name="measureType" type="xs:string" minOccurs="0"/>
+            <xs:element name="measureValue" type="xs:double" minOccurs="0"/>
+            <xs:element name="mid" type="xs:long"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
+
+```
+
 ***
 - <a name="measure"></a> **Measure**:
 
@@ -234,3 +260,23 @@ This object represent a measure, it contains:
 - the name of the measure;
 - the type of the measure (e.g. steps, height, etc..);
 - the value of the measure. 
+
+The *Measure* object is defined by the following XML schema:
+
+```xml
+<xs:schema xmlns:tns="http://soap.dataservice.myhealthylife/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0">
+
+    <xs:element name="measure" type="measure_type"/>
+
+    <xs:complexType name="measure_type">
+        <xs:sequence>
+            <xs:element name="dateRegistered" type="xs:dateTime" minOccurs="0"/>
+            <xs:element name="measureType" type="xs:string" minOccurs="0"/>
+            <xs:element name="measureValue" type="xs:double" minOccurs="0"/>
+            <xs:element name="mid" type="xs:long"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
+
+```
